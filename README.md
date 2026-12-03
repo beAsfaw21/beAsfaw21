@@ -32,7 +32,7 @@ My interests extend from the mathematical foundations of electrical engineering 
 - 🎓 **Education:** B.Sc. in Electrical and Computer Engineering
 - 🏛️ **University:** Addis Ababa University
 - 💻 **Development:** Full-stack applications and backend systems
-- 🤖 **Exploring:** Machine Learning, AI and Data Science
+- 🤖 **Exploring:** Machine Learning and AI
 - ⚡ **Engineering:** Communication Systems, Signal Processing and Smart Grids
 - 🌍 **Location:** Ethiopia
 
@@ -77,17 +77,6 @@ My interests extend from the mathematical foundations of electrical engineering 
 - Intelligent Systems
 - Predictive Modeling
 - AI Applications
-
-</td>
-<td width="50%">
-
-### 📊 Data Science
-
-- Python for Data Science
-- Data Analysis
-- Mathematical Modeling
-- Statistical Learning
-- Data Visualization
 
 </td>
 </tr>
