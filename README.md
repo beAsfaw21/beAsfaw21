@@ -1,21 +1,16 @@
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080D19,35:102A43,70:176B87,100:00D4FF&height=220&section=header&text=BEFEKADU%20ASFAW&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Engineering%20Ideas%20Into%20Intelligent%20Systems&descSize=16&descAlignY=58&animation=fadeIn" alt="Befekadu Asfaw" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080D19,50:102A43,100:00D4FF&height=100&section=header&text=BEFEKADU%20ASFAW&fontSize=32&fontColor=FFFFFF&fontAlignY=42&desc=Engineering%20Ideas%20Into%20Intelligent%20Systems&descSize=12&descAlignY=65" />
 
-<a href="https://github.com/beAsfaw21">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=800&lines=Electrical+%26+Computer+Engineering+Student;Full-Stack+Developer;Exploring+Artificial+Intelligence+%26+Machine+Learning;Building+Interactive+Engineering+Solutions;Learning.+Building.+Innovating." alt="Typing animation" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&height=25&lines=Electrical+%26+Computer+Engineering;Full-Stack+Developer;Exploring+Artificial+Intelligence+%26+Machine+Learning" />
 
-<br/><br/>
-
+<p>
 <a href="https://github.com/beAsfaw21?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20MY%20PROJECTS-00D4FF?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/EXPLORE%20PROJECTS-00D4FF?style=for-the-badge&logo=github&logoColor=white" />
 </a>
+</p>
 
-<br/><br/>
-
-**ENGINEERING · SOFTWARE · ARTIFICIAL INTELLIGENCE · INNOVATION**
+**ENGINEERING · SOFTWARE · ARTIFICIAL INTELLIGENCE**
 
 </div>
 
@@ -23,18 +18,13 @@
 
 ## 👨‍💻 About Me
 
-I'm **Befekadu Asfaw**, a fourth-year Electrical and Computer Engineering student at **Addis Ababa University, Ethiopia**, with a strong interest in the intersection of engineering, software development, and intelligent technology.
+Electrical & Computer Engineering student at **Addis Ababa University**, passionate about building full-stack applications and intelligent engineering solutions.
 
-I enjoy transforming ideas into working systems — building applications, exploring complex engineering concepts, and using software to make technology more accessible and understandable.
-
-My interests extend from the mathematical foundations of electrical engineering to full-stack development and the emerging possibilities of artificial intelligence.
-
-- 🎓 **Education:** B.Sc. in Electrical and Computer Engineering
-- 🏛️ **University:** Addis Ababa University
-- 💻 **Development:** Full-stack applications and backend systems
-- 🤖 **Exploring:** Machine Learning and AI
-- 🌍 **Location:** Ethiopia
-
+🎓 B.Sc. Electrical & Computer Engineering · AAU  
+💻 Full-Stack & Backend Development  
+🤖 Artificial Intelligence & Machine Learning  
+⚡ Signal Processing & Intelligent Systems  
+🌍 Ethiopia
 
 ---
 
@@ -96,26 +86,22 @@ Developing practical backend applications while learning API design, authenticat
 
 
 
+
 <div align="center">
 
 ## ◈ GITHUB ANALYTICS
 
-*My coding activity and development journey.*
+<sub>My coding activity and development journey.</sub>
 
 <a href="https://github.com/beAsfaw21">
-  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=beAsfaw21&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080D19&title_color=00D4FF&icon_color=00D4FF&text_color=FFFFFF" alt="GitHub statistics"/>
+<img width="48%" src="https://github-stats-extended.vercel.app/api?username=beAsfaw21&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080D19&title_color=00D4FF&icon_color=00D4FF&text_color=FFFFFF&hide=contribs" />
 </a>
 <a href="https://github.com/beAsfaw21?tab=repositories">
-  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=beAsfaw21&layout=compact&theme=tokyonight&hide_border=true&bg_color=080D19&title_color=00D4FF&text_color=FFFFFF&langs_count=8" alt="Most used programming languages"/>
+<img width="48%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=beAsfaw21&layout=compact&theme=tokyonight&hide_border=true&bg_color=080D19&title_color=00D4FF&text_color=FFFFFF&langs_count=6" />
 </a>
 
-<br/><br/>
+<br/>
 
-<a href="https://github.com/beAsfaw21">
-  <img width="80%" src="https://github-readme-streak-stats.herokuapp.com/?user=beAsfaw21&theme=tokyonight&hide_border=true&background=080D19&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF" alt="GitHub contribution streak"/>
-</a>
-
-<br/><br/>
-
+<img width="65%" src="https://github-readme-streak-stats.herokuapp.com/?user=beAsfaw21&theme=tokyonight&hide_border=true&background=080D19&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF" />
 
 </div>
