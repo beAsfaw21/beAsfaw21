@@ -33,28 +33,22 @@ My interests extend from the mathematical foundations of electrical engineering 
 - 🏛️ **University:** Addis Ababa University
 - 💻 **Development:** Full-stack applications and backend systems
 - 🤖 **Exploring:** Machine Learning and AI
-- ⚡ **Engineering:** Communication Systems, Signal Processing and Smart Grids
 - 🌍 **Location:** Ethiopia
 
-> My goal is to bridge the gap between engineering theory, software innovation, and intelligent systems.
 
 ---
 
 
 ## 🌟 Featured Projects
 
-### 🌊 MogedLab
-**Interactive Communications Engineering Learning Platform**
+### 🖥️ CPU Simulator
+**Computer Architecture & CPU Execution Statistics**
 
-An interactive engineering learning environment designed to transform mathematical theory into practical visual experiments.
-
-Explore Fourier transforms, analytical I/Q envelopes, modulation techniques, AWGN link budgets, and real-world communication systems.
-
-**Focus:** Communications Engineering · Signal Processing · Interactive Learning
+Exploring computer architecture through CPU simulation, including execution cycles and cycles per instruction (CPI).
 
 <p>
-<a href="https://moged-app.vercel.app">
-<img src="https://img.shields.io/badge/LAUNCH%20MOGEDLAB-00D4FF?style=for-the-badge&logo=vercel&logoColor=white" />
+<a href="https://github.com/beAsfaw21/CPU-Stimulator">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 </p>
 
@@ -72,16 +66,24 @@ A modern expense tracking application focused on personal financial management, 
 
 **Technologies:** React Native · Expo · PostgreSQL
 
-### 🖥️ CPU Simulator
-**Computer Architecture & CPU Execution Statistics**
 
-Exploring computer architecture through CPU simulation, including execution cycles and cycles per instruction (CPI).
+
+### 🌊 MogedLab
+**Interactive Communications Engineering Learning Platform**
+
+An interactive engineering learning environment designed to transform mathematical theory into practical visual experiments.
+
+Explore Fourier transforms, analytical I/Q envelopes, modulation techniques, AWGN link budgets, and real-world communication systems.
+
+**Focus:** Communications Engineering · Signal Processing · Interactive Learning
 
 <p>
-<a href="https://github.com/beAsfaw21/CPU-Stimulator">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white" />
+<a href="https://moged-app.vercel.app">
+<img src="https://img.shields.io/badge/LAUNCH%20MOGEDLAB-00D4FF?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
 </p>
+
+
 
 ### ⚙️ Backend Development
 **Building and Understanding Server-Side Systems**
