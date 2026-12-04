@@ -40,79 +40,6 @@ My interests extend from the mathematical foundations of electrical engineering 
 
 ---
 
-## 🚀 My Technical Interests
-
-<table>
-<tr>
-<td width="50%">
-
-### ⚡ Electrical Engineering
-
-- Communication Systems
-- Digital Signal Processing
-- Smart Grid Technologies
-- Renewable Energy Systems
-- Microgrid Modeling
-
-</td>
-<td width="50%">
-
-### 💻 Software Engineering
-
-- Full-Stack Development
-- Backend Architecture
-- Database Design
-- REST API Development
-- Interactive Applications
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 🤖 Artificial Intelligence
-
-- Machine Learning
-- Deep Learning
-- Intelligent Systems
-- Predictive Modeling
-- AI Applications
-
-</td>
-</tr>
-</table>
-
----
-
-## 🛠️ Technology Stack
-
-### Programming Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,java,js,ts&theme=dark" alt="Programming languages" />
-</p>
-
-### Frontend Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,html,css,tailwind&theme=dark" alt="Frontend technologies" />
-</p>
-
-### Backend & Databases
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres&theme=dark" alt="Backend and databases" />
-</p>
-
-### Tools & Environment
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker,postman,bun&theme=dark" alt="Development tools" />
-</p>
-
-**Currently exploring:** PyTorch · TensorFlow · Scikit-learn · NumPy · Pandas · Altium Designer
-
----
 
 ## 🌟 Featured Projects
 
@@ -165,17 +92,7 @@ Developing practical backend applications while learning API design, authenticat
 
 ---
 
-## 📚 Current Learning Journey
 
-| Focus | Learning Goals |
-|:---|:---|
-| 🧠 DSA | Data Structures, Algorithms and LeetCode |
-| 🤖 Machine Learning | Model Training, Evaluation and Mathematics |
-| 💻 Full-Stack | React, TypeScript and Backend Architecture |
-| ⚡ Engineering Design | Altium Designer and Electronics |
-| 🌱 Energy Systems | Microgrid Modeling and Optimization |
-
----
 
 <div align="center">
 
@@ -198,8 +115,5 @@ Developing practical backend applications while learning API design, authenticat
 
 <br/><br/>
 
-<a href="https://github.com/beAsfaw21?tab=repositories">
-  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=beAsfaw21&bg_color=080D19&color=00D4FF&line=00D4FF&point=FFFFFF&area=true&hide_border=true&custom_title=CONTRIBUTION%20ACTIVITY" alt="GitHub contribution activity"/>
-</a>
 
 </div>
