@@ -86,16 +86,17 @@ An interactive platform transforming mathematical theory into practical communic
 
 
 
+
 ## GitHub Analytics
 
 <div align="center">
 
 <a href="https://github.com/beAsfaw21">
-<img height="165" src="https://github-stats-extended.vercel.app/api?username=beAsfaw21&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080D19&title_color=00D4FF&icon_color=00D4FF&text_color=FFFFFF&hide=contribs,prs,issues&show=prs_merged,issues_authored&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&number_format=long" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=beAsfaw21&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=080D19&title_color=00D4FF&icon_color=00D4FF&text_color=FFFFFF&hide=contribs&show=prs_merged,issues_authored&number_format=long" />
 </a>
 
 <a href="https://github.com/beAsfaw21?tab=repositories">
-<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=beAsfaw21&layout=compact&theme=tokyonight&hide_border=true&bg_color=080D19&title_color=00D4FF&text_color=FFFFFF&langs_count=6&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=beAsfaw21&layout=compact&theme=tokyonight&hide_border=true&bg_color=080D19&title_color=00D4FF&text_color=FFFFFF&langs_count=6" />
 </a>
 
 <br/>
