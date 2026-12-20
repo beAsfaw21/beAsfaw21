@@ -82,22 +82,28 @@ An interactive platform transforming mathematical theory into practical communic
 
 
 
+
+
+
+
 ## GitHub Analytics
 
 <div align="center">
 
 <a href="https://github.com/beAsfaw21">
-<img height="145" src="https://github-stats-extended.vercel.app/api?username=beAsfaw21&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080D19&title_color=00D4FF&icon_color=00D4FF&text_color=FFFFFF&hide=contribs" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=beAsfaw21&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080D19&title_color=00D4FF&icon_color=00D4FF&text_color=FFFFFF&hide=contribs,prs,issues&show=prs_merged,issues_authored&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&number_format=long" />
 </a>
+
 <a href="https://github.com/beAsfaw21?tab=repositories">
-<img height="145" src="https://github-stats-extended.vercel.app/api/top-langs/?username=beAsfaw21&layout=compact&theme=tokyonight&hide_border=true&bg_color=080D19&title_color=00D4FF&text_color=FFFFFF&langs_count=6" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=beAsfaw21&layout=compact&theme=tokyonight&hide_border=true&bg_color=080D19&title_color=00D4FF&text_color=FFFFFF&langs_count=6&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR" />
 </a>
 
 <br/>
 
-<img width="65%" src="https://github-readme-streak-stats.herokuapp.com/?user=beAsfaw21&theme=tokyonight&hide_border=true&background=080D19&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF" />
+<img width="75%" src="https://streak-stats.demolab.com/?user=beAsfaw21&theme=tokyonight&hide_border=true&background=080D19&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF" />
 
 </div>
+
 
 ---
 
