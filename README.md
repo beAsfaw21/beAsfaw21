@@ -83,17 +83,12 @@ An interactive platform transforming mathematical theory into practical communic
 
 
 
-
-
-
-
-
 ## GitHub Analytics
 
 <div align="center">
 
 <a href="https://github.com/beAsfaw21">
-<img height="165" src="https://github-stats-extended.vercel.app/api?username=beAsfaw21&rank_icon=github&show_icons=true&include_all_commits=true&theme=dark_github" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=beAsfaw21&rank_icon=github&include_all_commits=true&theme=dark_github" />
 </a>
 
 <a href="https://github.com/beAsfaw21?tab=repositories">
@@ -102,9 +97,14 @@ An interactive platform transforming mathematical theory into practical communic
 
 <br/>
 
-<img width="75%" src="https://streak-stats.demolab.com/?user=beAsfaw21&theme=tokyonight&hide_border=true&background=080D19&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF" />
+<img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=beAsfaw21&theme=tokyonight&hide_border=true&background=080D19&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF" />
 
 </div>
+
+
+
+
+
 
 
 ---
